@@ -69,7 +69,7 @@ Detection is not guaranteed by a supported file format or sufficient embedding c
 
 The current Tartarus repository lists Steghide among the frontend analyzer names and provides a passphrase field in the upload interface. However, this does not confirm a completed backend analyzer.
 
-The backend analyzer directory contains only a `.gitkeep` placeholder, with no implemented Steghide analysis module. The frontend upload helper also includes a mock upload path when the backend upload endpoint is not configured.
+The backend now includes a plugin-based analyzer architecture, with a base analyzer interface, a registry for managing analyzers, and an implemented file-size analyzer. However, the presence of this architecture does not confirm that Steghide itself has been implemented as a backend analyzer. The frontend upload helper also includes a mock upload path when the backend upload endpoint is not configured.
 
 Therefore, Steghide is represented in the frontend workflow, but a working backend Steghide analyzer is not confirmed by the current source. Detection and extraction described here refer to the Steghide command-line tool.
 
